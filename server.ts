@@ -42,7 +42,7 @@ if (process.env.NODE_ENV !== 'production') {
 
 // Start the Bun server with console: true
 const server = Bun.serve({
-  port: 8080,
+  port: 3000,
   development: {
     console: true, // This enables frontend console logs to appear in backend!
   },
